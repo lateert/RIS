@@ -1,0 +1,29 @@
+@{
+    ViewBag.Title = "Home";
+}
+
+<div class="jumbotron">
+    <h1>Student attendance</h1>
+    <p class="lead">ASP.NET MVC 5 + Entity Framework 6 Code First. Students, subjects and attendance records.</p>
+    <p>
+        @Html.ActionLink("Open attendance", "Index", "StudentSubjectAttendances", null, new { @class = "btn btn-primary btn-lg" })
+    </p>
+</div>
+
+<div class="row">
+    <div class="col-md-4">
+        <h2>Students</h2>
+        <p>CRUD for students and groups.</p>
+        <p>@Html.ActionLink("Students »", "Index", "Students", null, new { @class = "btn btn-default" })</p>
+    </div>
+    <div class="col-md-4">
+        <h2>Subjects</h2>
+        <p>CRUD for subjects and teachers.</p>
+        <p>@Html.ActionLink("Subjects »", "Index", "Subjects", null, new { @class = "btn btn-default" })</p>
+    </div>
+    <div class="col-md-4">
+        <h2>Attendance</h2>
+        <p>Records with filter by student, subject, date and presence.</p>
+        <p>@Html.ActionLink("Attendance »", "Index", "StudentSubjectAttendances", null, new { @class = "btn btn-default" })</p>
+    </div>
+</div>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<BusStation>
+  <Bus number="A-101" route="Минск - Гродно">
+    <Trip id="1" date="2026-11-27" time="08:30" seats="40" free="38" price="28.50" />
+    <Trip id="2" date="2026-11-28" time="14:00" seats="40" free="40" price="28.50" />
+    <Trip id="3" date="2026-11-29" time="09:15" seats="40" free="39" price="30.00" />
+  </Bus>
+  <Bus number="B-205" route="Минск - Брест">
+    <Trip id="4" date="2026-11-27" time="07:00" seats="45" free="45" price="32.00" />
+    <Trip id="5" date="2026-11-28" time="16:40" seats="45" free="42" price="32.00" />
+    <Trip id="6" date="2026-11-30" time="11:20" seats="45" free="45" price="34.50" />
+  </Bus>
+  <Bus number="C-310" route="Минск - Витебск">
+    <Trip id="7" date="2026-11-27" time="10:00" seats="36" free="36" price="25.00" />
+    <Trip id="8" date="2026-11-28" time="18:30" seats="36" free="35" price="25.00" />
+    <Trip id="9" date="2026-11-29" time="12:45" seats="36" free="36" price="27.00" />
+  </Bus>
+  <Passengers>
+    <Passenger id="11111111-1111-1111-1111-111111111111" created="2026-11-20 10:15:00">
+      <FullName>Иванов Иван Иванович</FullName>
+      <Phone>+375291112233</Phone>
+      <PassportSeries>AB</PassportSeries>
+      <PassportNumber>1234567</PassportNumber>
+      <TripId>1</TripId>
+      <Route>Минск - Гродно</Route>
+      <TripDate>2026-11-27</TripDate>
+    </Passenger>
+    <Passenger id="22222222-2222-2222-2222-222222222222" created="2026-11-21 12:40:00">
+      <FullName>Петрова Анна Сергеевна</FullName>
+      <Phone>+375333334455</Phone>
+      <PassportSeries>MP</PassportSeries>
+      <PassportNumber>7654321</PassportNumber>
+      <TripId>1</TripId>
+      <Route>Минск - Гродно</Route>
+      <TripDate>2026-11-27</TripDate>
+    </Passenger>
+    <Passenger id="33333333-3333-3333-3333-333333333333" created="2026-11-22 09:05:00">
+      <FullName>Сидоров Олег Петрович</FullName>
+      <Phone>80291234567</Phone>
+      <PassportSeries>KB</PassportSeries>
+      <PassportNumber>9988776</PassportNumber>
+      <TripId>5</TripId>
+      <Route>Минск - Брест</Route>
+      <TripDate>2026-11-28</TripDate>
+    </Passenger>
+    <Passenger id="44444444-4444-4444-4444-444444444444" created="2026-11-22 15:20:00">
+      <FullName>Козлова Мария Алексеевна</FullName>
+      <Phone>+375447778899</Phone>
+      <PassportSeries>AB</PassportSeries>
+      <PassportNumber>5566778</PassportNumber>
+      <TripId>8</TripId>
+      <Route>Минск - Витебск</Route>
+      <TripDate>2026-11-28</TripDate>
+    </Passenger>
+  </Passengers>
+</BusStation>

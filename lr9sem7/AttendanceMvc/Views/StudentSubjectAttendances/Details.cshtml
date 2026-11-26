@@ -1,0 +1,23 @@
+@model AttendanceMvc.Models.StudentSubjectAttendance
+@{
+    ViewBag.Title = "Attendance details";
+}
+<h2>Details</h2>
+<div>
+    <h4>StudentSubjectAttendance</h4>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>Student name</dt>
+        <dd>@Html.ActionLink(Model.Student.FullName, "Details", "Students", new { id = Model.StudentId }, null)</dd>
+        <dt>Subject name</dt>
+        <dd>@Html.ActionLink(Model.Subject.Name, "Details", "Subjects", new { id = Model.SubjectId }, null)</dd>
+        <dt>@Html.DisplayNameFor(model => model.Date)</dt>
+        <dd>@Model.Date.ToString("dd.MM.yyyy")</dd>
+        <dt>@Html.DisplayNameFor(model => model.IsPresent)</dt>
+        <dd>@(Model.IsPresent ? "Yes" : "No")</dd>
+    </dl>
+</div>
+<p>
+    @Html.ActionLink("Edit", "Edit", new { id = Model.Id }) |
+    @Html.ActionLink("Back to List", "Index")
+</p>

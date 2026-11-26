@@ -1,0 +1,29 @@
+body {
+    padding-top: 50px;
+    padding-bottom: 20px;
+}
+
+.body-content {
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.field-validation-error {
+    color: #b94a48;
+}
+
+.input-validation-error {
+    border: 1px solid #b94a48;
+}
+
+.table td, .table th {
+    vertical-align: middle !important;
+}
+
+.filter-box {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #f7f7f7;
+    border: 1px solid #e3e3e3;
+    border-radius: 4px;
+}
